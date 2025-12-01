@@ -1,0 +1,40 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.wrapper {
+  display: grid;
+  grid-template-areas: 
+  "header header header header"
+  "main main . sidebar"
+  "footer footer footer footer"
+  ;
+  text-align: center;
+  color: #fff
+}
+
+.item1 {
+  background-color: aqua;
+  grid-area: header;
+}
+
+.item2 {
+  background-color: teal;
+  grid-area: main;
+}
+
+.item3 {
+  background-color: #fff;
+  /* grid-area: '.'; */
+}
+
+.item4 {
+  background-color: chartreuse;
+  grid-area: sidebar;
+}
+.item5 {
+  background-color: tan;
+  grid-area: footer;
+}
